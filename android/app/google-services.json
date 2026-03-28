@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309647960430",
+    "project_id": "farmerai-29587",
+    "storage_bucket": "farmerai-29587.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309647960430:android:e7a3008261682bc0c6b97f",
+        "android_client_info": {
+          "package_name": "com.example.farmer_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzWoMSSDTtTz2Bm9w0N5P9_2ObuC8PK60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
